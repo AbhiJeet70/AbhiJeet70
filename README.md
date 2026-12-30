@@ -10,8 +10,11 @@ AI security and reliability researcher, moving into AI development. I research h
 
 **[How Robust Are Higher-Order GNNs?](https://github.com/AbhiJeet70/How-Robust-Are-Higher-Order-Graph-Neural-Networks-to-Backdoor-Attacks)**: Measures how well higher-order graph models resist backdoor attacks. Published at Canadian AI 2025.
 
-I now study fairness and decision reliability in large language models at the [THREADS Lab](https://threadslab.org/), Brock University.
+**What I'm working on now**
+
+- I study fairness and decision reliability in large language models at the [THREADS Lab](https://threadslab.org/), Brock University. Three manuscripts are under review.
+- I recently finished a Mitacs project, building an [AI application that reads engineering documents](https://abhijeet70.github.io/projects/document-extraction/).
 
 Python · PyTorch · PyTorch Geometric · FastAPI · Docker · Google Cloud
 
-📍 Toronto, Ontario · [abhijeet70.github.io](https://abhijeet70.github.io) · [LinkedIn](https://www.linkedin.com/in/abhijeet-dhali) · [Google Scholar](https://scholar.google.com/citations?user=NV-Km9cAAAAJ)
+📍 Toronto, Ontario · [abhijeet70.github.io](https://abhijeet70.github.io) · [LinkedIn](https://www.linkedin.com/in/abhijeet-dhali) · [Google Scholar](https://scholar.google.com/citations?user=NV-Km9cAAAAJ) · [Email](mailto:abhi041096@gmail.com)

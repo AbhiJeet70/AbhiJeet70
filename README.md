@@ -7,7 +7,7 @@ My research is mainly about **AI safety**: secure AI, responsible and fair AI, A
 ### Selected projects and publications
 
 **[PartsScribe](https://github.com/AbhiJeet70/PartsScribe)** · [Live app](https://partsscribe.vercel.app) · [Summary](https://abhijeet70.github.io/projects/partsscribe/)<br>
-An AI agent that reads parts lists from equipment manuals, double-checks the doubtful rows and leaves the unclear ones to a person. Other AI apps can search the manuals through its MCP server.
+Turns a scanned manual page into a parts list, and answers questions about 21,000 parts with the source pages shown. While testing it, I found that 78 of 944 part numbers in a public benchmark's answer key did not match the printed page.
 
 **[Can we trust what language models decide?](https://abhijeet70.github.io/projects/llm-reliability/)**<br>
 Fair AI, governance and observability research across 245,000+ model responses, at the [THREADS Lab](https://threadslab.org/), Brock University. Three manuscripts are under review.

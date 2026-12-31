@@ -1,6 +1,6 @@
 ## Abhijeet Dhali
 
-AI safety and governance researcher, moving into agentic AI development.
+I build and test AI agents, with a background in AI safety research.
 
 My research is mainly about **AI safety**: secure AI, responsible and fair AI, AI governance and AI observability. I study how AI models fail, and I want to build ones that hold up.
 

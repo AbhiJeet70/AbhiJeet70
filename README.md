@@ -10,7 +10,7 @@ My research is mainly about **AI safety**: secure AI, responsible and fair AI, A
 Turns a scanned manual page into a parts list, and answers questions about 21,000 parts with the source pages shown.
 
 **[Can we trust what language models decide?](https://abhijeet70.github.io/projects/llm-reliability/)**<br>
-Fair AI, governance and observability research across 245,000+ model responses, at the [THREADS Lab](https://threadslab.org/), Brock University. Three manuscripts are under review.
+Fair AI, governance and observability research across 245,000+ model responses, at the [THREADS Lab](https://threadslab.org/), Brock University. One paper was accepted at ACM TRUST 2027, and two manuscripts are under review.
 
 **[SPROUT-GNN](https://github.com/AbhiJeet70/SPROUT_GNN)** · [Summary](https://abhijeet70.github.io/projects/sprout-gnn/)<br>
 A graph neural network with its defence against backdoor attacks built in. On the Cora dataset, attacks that succeeded 70–97% of the time on a standard model succeeded 0–20% of the time here. It earned both IEEE artifact badges at CASCON 2025.
